@@ -1,0 +1,21 @@
+{
+  "name": "wt2-24-maratov",
+  "version": "1.0.0",
+  "description": "WT2 Assignment 1 - Variant 24: Museum and Art Gallery Catalog (Exhibition Capacity Calculator)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "wt2",
+    "museum",
+    "variant-24"
+  ],
+  "author": "Nursultan Maratov",
+  "license": "ISC",
+  "dependencies": {}
+}

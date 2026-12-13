@@ -1,0 +1,30 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000024",
+    "input": {
+      "hallArea": 240,
+      "m2PerVisitor": 4,
+      "openingHours": 8,
+      "visitLength": 60
+    },
+    "result": {
+      "maxVisitorsAtOnce": 60,
+      "slotsPerDay": 8,
+      "visitorsPerDay": 480,
+      "category": "standard",
+      "categoryLabel": "Standard Exhibition",
+      "slotSchedule": [
+        { "slot": 1, "start": "09:00", "end": "10:00", "capacity": 60 },
+        { "slot": 2, "start": "10:00", "end": "11:00", "capacity": 60 },
+        { "slot": 3, "start": "11:00", "end": "12:00", "capacity": 60 },
+        { "slot": 4, "start": "12:00", "end": "13:00", "capacity": 60 },
+        { "slot": 5, "start": "13:00", "end": "14:00", "capacity": 60 },
+        { "slot": 6, "start": "14:00", "end": "15:00", "capacity": 60 },
+        { "slot": 7, "start": "15:00", "end": "16:00", "capacity": 60 },
+        { "slot": 8, "start": "16:00", "end": "17:00", "capacity": 60 }
+      ]
+    },
+    "createdAt": "2026-12-13T10:00:00.000Z",
+    "note": "Seed record by Nursultan Maratov (Student ID: 253161)"
+  }
+]
